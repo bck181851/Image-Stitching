@@ -1,0 +1,9 @@
+sequence,mode,status_code,file
+rotation,panorama,0,rotation_opencv_panorama.png
+rotation,scans,0,rotation_opencv_scans.png
+rotation_exposure,panorama,0,rotation_exposure_opencv_panorama.png
+rotation_exposure,scans,0,rotation_exposure_opencv_scans.png
+translation_planar,panorama,0,translation_planar_opencv_panorama.png
+translation_planar,scans,0,translation_planar_opencv_scans.png
+translation_depth,panorama,3,
+translation_depth,scans,0,translation_depth_opencv_scans.png

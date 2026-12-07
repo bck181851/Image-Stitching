@@ -1,0 +1,41 @@
+sequence,i,j,method,file,correct_accepted,correct_rejected,wrong
+rotation,2,3,SIFT,matches_rotation_2_3_sift.png,1261,0,13
+rotation,2,3,ORB,matches_rotation_2_3_orb.png,170,0,8
+rotation,2,3,AKAZE,matches_rotation_2_3_akaze.png,255,0,19
+rotation,2,3,DISK + LightGlue,matches_rotation_2_3_disk.png,1424,1,9
+rotation,2,3,LoFTR,matches_rotation_2_3_loftr.png,4710,0,6
+rotation,3,6,SIFT,matches_rotation_3_6_sift.png,200,0,11
+rotation,3,6,ORB,matches_rotation_3_6_orb.png,85,4,13
+rotation,3,6,AKAZE,matches_rotation_3_6_akaze.png,98,0,12
+rotation,3,6,DISK + LightGlue,matches_rotation_3_6_disk.png,262,0,17
+rotation,3,6,LoFTR,matches_rotation_3_6_loftr.png,1971,1,36
+rotation_exposure,2,3,SIFT,matches_rotation_exposure_2_3_sift.png,1110,0,9
+rotation_exposure,2,3,ORB,matches_rotation_exposure_2_3_orb.png,172,0,9
+rotation_exposure,2,3,AKAZE,matches_rotation_exposure_2_3_akaze.png,195,0,14
+rotation_exposure,2,3,DISK + LightGlue,matches_rotation_exposure_2_3_disk.png,1414,0,6
+rotation_exposure,2,3,LoFTR,matches_rotation_exposure_2_3_loftr.png,4673,0,16
+rotation_exposure,3,6,SIFT,matches_rotation_exposure_3_6_sift.png,204,0,6
+rotation_exposure,3,6,ORB,matches_rotation_exposure_3_6_orb.png,67,5,12
+rotation_exposure,3,6,AKAZE,matches_rotation_exposure_3_6_akaze.png,98,0,12
+rotation_exposure,3,6,DISK + LightGlue,matches_rotation_exposure_3_6_disk.png,288,0,20
+rotation_exposure,3,6,LoFTR,matches_rotation_exposure_3_6_loftr.png,1894,1,45
+translation_planar,2,3,SIFT,matches_translation_planar_2_3_sift.png,5048,0,81
+translation_planar,2,3,ORB,matches_translation_planar_2_3_orb.png,340,0,20
+translation_planar,2,3,AKAZE,matches_translation_planar_2_3_akaze.png,235,0,6
+translation_planar,2,3,DISK + LightGlue,matches_translation_planar_2_3_disk.png,1632,0,10
+translation_planar,2,3,LoFTR,matches_translation_planar_2_3_loftr.png,6280,0,0
+translation_planar,3,6,SIFT,matches_translation_planar_3_6_sift.png,2217,0,111
+translation_planar,3,6,ORB,matches_translation_planar_3_6_orb.png,308,0,8
+translation_planar,3,6,AKAZE,matches_translation_planar_3_6_akaze.png,196,0,4
+translation_planar,3,6,DISK + LightGlue,matches_translation_planar_3_6_disk.png,1302,0,12
+translation_planar,3,6,LoFTR,matches_translation_planar_3_6_loftr.png,5530,0,0
+translation_depth,2,3,SIFT,matches_translation_depth_2_3_sift.png,723,340,16
+translation_depth,2,3,ORB,matches_translation_depth_2_3_orb.png,69,56,13
+translation_depth,2,3,AKAZE,matches_translation_depth_2_3_akaze.png,69,99,29
+translation_depth,2,3,DISK + LightGlue,matches_translation_depth_2_3_disk.png,631,675,23
+translation_depth,2,3,LoFTR,matches_translation_depth_2_3_loftr.png,2051,3056,117
+translation_depth,3,6,SIFT,matches_translation_depth_3_6_sift.png,110,77,10
+translation_depth,3,6,ORB,matches_translation_depth_3_6_orb.png,51,4,1
+translation_depth,3,6,AKAZE,matches_translation_depth_3_6_akaze.png,12,11,9
+translation_depth,3,6,DISK + LightGlue,matches_translation_depth_3_6_disk.png,396,219,18
+translation_depth,3,6,LoFTR,matches_translation_depth_3_6_loftr.png,2074,1265,90

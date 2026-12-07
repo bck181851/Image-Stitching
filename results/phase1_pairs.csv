@@ -1,0 +1,36 @@
+pair,method,keypoints_i,keypoints_j,matches,fitted,inliers,inlier_ratio,status,mosaic,match_figure,overlap_mae
+rotation,SIFT,722.0,913.0,283,True,267,0.9434628975265018,ok,phase1_rotation.png,phase1_rotation_matches.png,3.4590678215026855
+rotation,ORB,497.0,500.0,126,True,110,0.873015873015873,ok,,,
+rotation,AKAZE,242.0,193.0,81,True,76,0.9382716049382716,ok,,,
+rotation,DISK + LightGlue,1669.0,1976.0,1018,True,1007,0.9891944990176817,ok,,,
+rotation,LoFTR,,,1267,True,1258,0.9928966061562746,ok,,,
+translation_depth,SIFT,760.0,768.0,209,True,148,0.7081339712918661,ok,phase1_translation_depth.png,phase1_translation_depth_matches.png,28.91398048400879
+translation_depth,ORB,490.0,500.0,51,True,19,0.37254901960784315,ok,,,
+translation_depth,AKAZE,195.0,187.0,29,True,12,0.41379310344827586,ok,,,
+translation_depth,DISK + LightGlue,1799.0,1967.0,898,True,353,0.3930957683741648,ok,,,
+translation_depth,LoFTR,,,1545,True,574,0.37152103559870553,ok,,,
+planar,SIFT,920.0,1019.0,552,True,538,0.9746376811594203,ok,phase1_planar.png,phase1_planar_matches.png,1.9173005819320679
+planar,ORB,459.0,441.0,259,True,251,0.9691119691119691,ok,,,
+planar,AKAZE,100.0,104.0,81,True,80,0.9876543209876543,ok,,,
+planar,DISK + LightGlue,2048.0,2048.0,1644,True,1640,0.9975669099756691,ok,,,
+planar,LoFTR,,,2040,True,2040,1.0,ok,,,
+lowtexture,SIFT,0.0,0.0,0,False,0,,no homography,,phase1_lowtexture_matches.png,
+lowtexture,ORB,0.0,0.0,0,False,0,,ok,,,
+lowtexture,AKAZE,0.0,0.0,0,False,0,,ok,,,
+lowtexture,DISK + LightGlue,225.0,249.0,5,True,4,0.8,ok,,,
+lowtexture,LoFTR,,,28,True,28,1.0,ok,phase1_lowtexture_loftr.png,phase1_lowtexture_loftr_matches.png,0.42504239082336426
+repeated,SIFT,201.0,206.0,115,True,75,0.6521739130434783,ok,phase1_repeated.png,phase1_repeated_matches.png,1.2251209020614624
+repeated,ORB,461.0,456.0,283,True,163,0.5759717314487632,ok,,,
+repeated,AKAZE,161.0,155.0,120,True,75,0.625,ok,,,
+repeated,DISK + LightGlue,732.0,756.0,525,True,477,0.9085714285714286,ok,,,
+repeated,LoFTR,,,1024,True,993,0.9697265625,ok,,,
+moving,SIFT,792.0,930.0,296,True,279,0.9425675675675675,ok,phase1_moving.png,phase1_moving_matches.png,6.642373085021973
+moving,ORB,497.0,500.0,93,True,80,0.8602150537634409,ok,,,
+moving,AKAZE,258.0,224.0,77,True,63,0.8181818181818182,ok,,,
+moving,DISK + LightGlue,1826.0,2003.0,1117,True,1112,0.9955237242614146,ok,,,
+moving,LoFTR,,,1415,True,1382,0.976678445229682,ok,,,
+lighting,SIFT,766.0,588.0,57,True,40,0.7017543859649122,ok,phase1_lighting.png,phase1_lighting_matches.png,45.61532211303711
+lighting,ORB,490.0,469.0,58,True,49,0.8448275862068966,ok,,,
+lighting,AKAZE,227.0,97.0,35,True,24,0.6857142857142857,ok,,,
+lighting,DISK + LightGlue,1813.0,1909.0,1018,True,940,0.9233791748526523,ok,,,
+lighting,LoFTR,,,1333,True,1298,0.9737434358589647,ok,,,
